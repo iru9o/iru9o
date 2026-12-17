@@ -1,0 +1,28 @@
+{
+  "user": "iru9o",
+  "theme": "night",
+  "other": "jogurii",
+  "title": "IRU9O",
+  "tagline": [
+    "SIDE PROJECTS AND SMALL TOOLS FOR THE GAMES I PLAY,",
+    "MADE AFTER DARK."
+  ],
+  "banner_alt": "A boy holding a starfruit stands in the sea at night, looking at the reflection of a sunny island. Links to jogurii, the day side.",
+  "repos": [
+    {
+      "name": "UnA",
+      "desc": "RUNS THE KITCHEN AND SALES FOR UP N ATOM ON IME ROLEPLAY."
+    },
+    {
+      "name": "Ime-Tambang",
+      "desc": "WORKS OUT THE MOST PROFITABLE CRAFT FROM YOUR MINING STOCK."
+    }
+  ],
+  "stack": [
+    "typescript",
+    "javascript",
+    "html5",
+    "githubpages",
+    "fivem"
+  ]
+}
